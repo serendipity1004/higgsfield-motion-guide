@@ -1,0 +1,17 @@
+# Starter: one object, two shots, 6 seconds. Copy this file to start your own film.
+film 1280 720 24
+sun 40 35
+
+box hero 0 0 0 0.6 1.2 0.6 0.75     # name, x y z (bottom center), width height depth, gray
+
+shot wide 3
+  lens 28
+  cam 4 1.6 5 -> 3 1.4 4            # camera position: start -> end
+  look 0 0.6 0
+
+shot close 3
+  lens 85 -> 100
+  orbit 20 -> 60                    # degrees around the look point
+  radius 2.2
+  height 1.0
+  look 0 0.8 0
